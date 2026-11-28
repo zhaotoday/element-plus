@@ -136,6 +136,7 @@ apps/admin/
 
 #### 开源
 
+- [looseleaf](https://github.com/kevintngo/looseleaf)
 - [semi-design](https://github.com/DouyinFE/semi-design)
 - [free-tailwind-admin-dashboard-template](https://github.com/Tailwind-Admin/free-tailwind-admin-dashboard-template)
 - [shadcn-examples](https://github.com/shadcn-examples/shadcn-examples)
